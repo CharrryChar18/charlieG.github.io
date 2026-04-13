@@ -1,0 +1,14 @@
+#text{
+    text-align: center;
+    font-family: monospace;
+    color: aliceblue;
+    font-size: 50px;
+    font-weight: bolder;
+    text-align: center;
+    margin-top: 20%;
+    text-shadow: 10px;
+}
+
+body{
+    background-image: url(Screenshot\ 2026-04-13\ at\ 12.23.22\ PM.jpg);
+}
